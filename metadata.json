@@ -1,0 +1,5 @@
+{
+  "name": "NPB Fan Tracker",
+  "description": "Track your attended NPB games, calculate personal win rates, and simulate game results with AI.",
+  "requestFramePermissions": []
+}
